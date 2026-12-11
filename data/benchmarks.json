@@ -1,0 +1,1215 @@
+{
+  "version": "2026.12",
+  "as_of": "2026-12-11",
+  "min_providers": 3,
+  "window_years": 5,
+  "benchmarks": [
+    {
+      "code": "TVB-LAUNCH",
+      "name": "Dedicated launch to orbit",
+      "unit": "USD/kg",
+      "what": "Price of a whole rocket, divided by its published capacity to the quoted orbit.",
+      "value": 7390,
+      "low": 350,
+      "high": 17193,
+      "providers": 14,
+      "offers": 17,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "etherealx",
+          "provider": "EtherealX",
+          "value": 350,
+          "offers": [
+            "etherealx-razor-crest-mk-1-reusable"
+          ]
+        },
+        {
+          "provider_slug": "expace-casic",
+          "provider": "Expace (CASIC)",
+          "value": 2997,
+          "offers": [
+            "expace-casic-kuaizhou-12"
+          ]
+        },
+        {
+          "provider_slug": "space-epoch-sepoch",
+          "provider": "Space Epoch (Sepoch)",
+          "value": 2997,
+          "offers": [
+            "space-epoch-sepoch-yuanxingzhe-1-reusable"
+          ]
+        },
+        {
+          "provider_slug": "landspace",
+          "provider": "LandSpace",
+          "value": 2997,
+          "offers": [
+            "landspace-zhuque-3"
+          ]
+        },
+        {
+          "provider_slug": "orienspace",
+          "provider": "Orienspace",
+          "value": 5993,
+          "offers": [
+            "orienspace-gravity-1"
+          ]
+        },
+        {
+          "provider_slug": "interstellar-technologies",
+          "provider": "Interstellar Technologies",
+          "value": 6204,
+          "offers": [
+            "interstellar-technologies-zero"
+          ]
+        },
+        {
+          "provider_slug": "cas-space",
+          "provider": "CAS Space",
+          "value": 7248,
+          "offers": [
+            "cas-space-kinetica-1",
+            "cas-space-kinetica-2-expendable"
+          ]
+        },
+        {
+          "provider_slug": "rocket-factory-augsburg",
+          "provider": "Rocket Factory Augsburg",
+          "value": 7532,
+          "offers": [
+            "rocket-factory-augsburg-rfa-one"
+          ]
+        },
+        {
+          "provider_slug": "phantom-space",
+          "provider": "Phantom Space",
+          "value": 9091,
+          "offers": [
+            "phantom-space-daytona-ii"
+          ]
+        },
+        {
+          "provider_slug": "hyimpulse",
+          "provider": "HyImpulse",
+          "value": 10880,
+          "offers": [
+            "hyimpulse-sl1"
+          ]
+        },
+        {
+          "provider_slug": "isar-aerospace",
+          "provider": "Isar Aerospace",
+          "value": 10880,
+          "offers": [
+            "isar-aerospace-spectrum"
+          ]
+        },
+        {
+          "provider_slug": "spacex",
+          "provider": "SpaceX",
+          "value": 12790,
+          "offers": [
+            "spacex-falcon-9",
+            "spacex-falcon-heavy"
+          ]
+        },
+        {
+          "provider_slug": "firefly-aerospace",
+          "provider": "Firefly Aerospace",
+          "value": 14563,
+          "offers": [
+            "firefly-aerospace-alpha"
+          ]
+        },
+        {
+          "provider_slug": "rocket-lab",
+          "provider": "Rocket Lab",
+          "value": 17193,
+          "offers": [
+            "rocket-lab-electron",
+            "rocket-lab-neutron"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-RIDE",
+      "name": "Rideshare to orbit",
+      "unit": "USD/kg",
+      "what": "A slot for a small satellite on a shared launch, per kilogram.",
+      "value": null,
+      "low": null,
+      "high": null,
+      "providers": 1,
+      "offers": 1,
+      "published": false,
+      "constituents": [
+        {
+          "provider_slug": "spacex",
+          "provider": "SpaceX",
+          "value": 7000,
+          "offers": [
+            "spacex-falcon-9-transporter-rideshare"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-EO-ARCHIVE",
+      "name": "Satellite imagery, archive",
+      "unit": "USD/km²",
+      "what": "Imagery already in a provider's catalogue, per square kilometre (all resolutions and sensors).",
+      "value": 7.4,
+      "low": 1.09,
+      "high": 39.31,
+      "providers": 19,
+      "offers": 25,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "axelspace",
+          "provider": "Axelspace",
+          "value": 1.09,
+          "offers": [
+            "axelspace-up42-axelglobe-grus-2-5-m-ps-5-m-ms-catalog-archive"
+          ]
+        },
+        {
+          "provider_slug": "taiwan-space-agency-tasa",
+          "provider": "Taiwan Space Agency (TASA)",
+          "value": 1.6,
+          "offers": [
+            "taiwan-space-agency-tasa-apollo-mapping-formosat-5-2-m-archive"
+          ]
+        },
+        {
+          "provider_slug": "hydrosat",
+          "provider": "Hydrosat",
+          "value": 1.74,
+          "offers": [
+            "hydrosat-up42-vanzyl-70-m-thermal-30-m-ms-catalog-archive"
+          ]
+        },
+        {
+          "provider_slug": "orbita-aerospace",
+          "provider": "Orbita Aerospace",
+          "value": 2,
+          "offers": [
+            "orbita-aerospace-apollo-mapping-ohs-10-m-32-band-hyperspectral-archive"
+          ]
+        },
+        {
+          "provider_slug": "kazakhstan-gharysh-sapary",
+          "provider": "Kazakhstan Gharysh Sapary",
+          "value": 3,
+          "offers": [
+            "kazakhstan-gharysh-sapary-apollo-mapping-kazeosat-1-1-m-archive"
+          ]
+        },
+        {
+          "provider_slug": "satellogic",
+          "provider": "Satellogic",
+          "value": 4,
+          "offers": [
+            "satellogic-satellogic-archive-imagery"
+          ]
+        },
+        {
+          "provider_slug": "planet",
+          "provider": "Planet",
+          "value": 6,
+          "offers": [
+            "planet-apollo-mapping-skysat-50-cm-archive",
+            "planet-apollo-mapping-planetscope-3-m-archive",
+            "planet-skywatch-tanager-30-m-hyperspectral-archive"
+          ]
+        },
+        {
+          "provider_slug": "geosat",
+          "provider": "GEOSAT",
+          "value": 7,
+          "offers": [
+            "geosat-apollo-mapping-geosat-2-75-cm-archive"
+          ]
+        },
+        {
+          "provider_slug": "impro",
+          "provider": "IMPRO",
+          "value": 7.31,
+          "offers": [
+            "impro-up42-gokturk-1-50-cm-pan-ps-catalog-archive",
+            "impro-eosda-gokturk-1-0-5-m-archive"
+          ]
+        },
+        {
+          "provider_slug": "up42",
+          "provider": "UP42",
+          "value": 7.4,
+          "offers": [
+            "up42-up42-vhr-optical-archive-category-entry-price"
+          ]
+        },
+        {
+          "provider_slug": "imagesat-international",
+          "provider": "ImageSat International",
+          "value": 10,
+          "offers": [
+            "imagesat-international-apollo-mapping-eros-b-70-cm-archive"
+          ]
+        },
+        {
+          "provider_slug": "21at",
+          "provider": "21AT",
+          "value": 16,
+          "offers": [
+            "21at-apollo-mapping-beijing-3n-bj3n-30-cm-archive"
+          ]
+        },
+        {
+          "provider_slug": "si-imaging-services",
+          "provider": "SI Imaging Services",
+          "value": 16,
+          "offers": [
+            "si-imaging-services-eosda-kompsat-3a-0-4-m-archive-via-eos-data-analytics"
+          ]
+        },
+        {
+          "provider_slug": "siwei-space-will",
+          "provider": "Siwei / Space Will",
+          "value": 17,
+          "offers": [
+            "siwei-space-will-eosda-superview-neo-1-0-3-m-archive-via-eos-data-analytics",
+            "siwei-space-will-eosda-superview-1-0-5-m-archive-via-eos-data-analytics"
+          ]
+        },
+        {
+          "provider_slug": "airbus",
+          "provider": "Airbus",
+          "value": 19.58,
+          "offers": [
+            "airbus-skywatch-pleiades-neo-30-cm-archive-via-skywatch",
+            "airbus-up42-pleiades-neo-30-cm-archive-via-up42",
+            "airbus-skywatch-pleiades-50-cm-archive-via-skywatch"
+          ]
+        },
+        {
+          "provider_slug": "chang-guang-satellite",
+          "provider": "Chang Guang Satellite",
+          "value": 22,
+          "offers": [
+            "chang-guang-satellite-apollo-mapping-jilin-1-30-cm-archive"
+          ]
+        },
+        {
+          "provider_slug": "maxar-vantor",
+          "provider": "Maxar / Vantor",
+          "value": 22.5,
+          "offers": [
+            "maxar-vantor-apollo-mapping-worldview-3-4-legion-30-cm-archive"
+          ]
+        },
+        {
+          "provider_slug": "iceye",
+          "provider": "ICEYE",
+          "value": 27.69,
+          "offers": [
+            "iceye-skywatch-iceye-spot-1-m-sar-archive-via-skywatch"
+          ]
+        },
+        {
+          "provider_slug": "satvu",
+          "provider": "SatVu",
+          "value": 39.31,
+          "offers": [
+            "satvu-up42-hotsat-mwir-thermal-3-5-m-catalog-archive"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-EO-TASKING",
+      "name": "Satellite imagery, new collection",
+      "unit": "USD/km²",
+      "what": "A satellite tasked to image an area for the buyer, per square kilometre (all resolutions and sensors).",
+      "value": 15.25,
+      "low": 2.42,
+      "high": 414,
+      "providers": 16,
+      "offers": 21,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "axelspace",
+          "provider": "Axelspace",
+          "value": 2.42,
+          "offers": [
+            "axelspace-up42-axelglobe-grus-2-5-m-ps-5-m-ms-tasking"
+          ]
+        },
+        {
+          "provider_slug": "hydrosat",
+          "provider": "Hydrosat",
+          "value": 6.96,
+          "offers": [
+            "hydrosat-up42-vanzyl-70-m-thermal-30-m-ms-tasking"
+          ]
+        },
+        {
+          "provider_slug": "wyvern",
+          "provider": "Wyvern",
+          "value": 7.5,
+          "offers": [
+            "wyvern-skywatch-dragonette-5-m-hyperspectral-tasking"
+          ]
+        },
+        {
+          "provider_slug": "pixxel",
+          "provider": "Pixxel",
+          "value": 9.79,
+          "offers": [
+            "pixxel-up42-firefly-hyperspectral-5-36-m-tasking"
+          ]
+        },
+        {
+          "provider_slug": "planet",
+          "provider": "Planet",
+          "value": 12,
+          "offers": [
+            "planet-skywatch-pelican-50-cm-tasking"
+          ]
+        },
+        {
+          "provider_slug": "21at",
+          "provider": "21AT",
+          "value": 12,
+          "offers": [
+            "21at-skywatch-triplesat-80-cm-tasking"
+          ]
+        },
+        {
+          "provider_slug": "impro",
+          "provider": "IMPRO",
+          "value": 12.86,
+          "offers": [
+            "impro-up42-gokturk-1-50-cm-pan-ps-tasking",
+            "impro-eosda-gokturk-1-0-5-m-standard-tasking"
+          ]
+        },
+        {
+          "provider_slug": "st-engineering-geo-insights",
+          "provider": "ST Engineering Geo-Insights",
+          "value": 14,
+          "offers": [
+            "st-engineering-geo-insights-apollo-mapping-ds-eo-50-cm-standard-tasking"
+          ]
+        },
+        {
+          "provider_slug": "satellogic",
+          "provider": "Satellogic",
+          "value": 16.5,
+          "offers": [
+            "satellogic-satellogic-standard-tasking",
+            "satellogic-satellogic-rush-tasking"
+          ]
+        },
+        {
+          "provider_slug": "airbus",
+          "provider": "Airbus",
+          "value": 32.5,
+          "offers": [
+            "airbus-skywatch-pleiades-neo-30-cm-tasking-via-skywatch",
+            "airbus-up42-pleiades-neo-30-cm-tasking-via-up42",
+            "airbus-skywatch-terrasar-x-staring-spotlight-25-cm-sar-tasking-via-skywatch"
+          ]
+        },
+        {
+          "provider_slug": "maxar-vantor",
+          "provider": "Maxar / Vantor",
+          "value": 33.75,
+          "offers": [
+            "maxar-vantor-apollo-mapping-worldview-3-legion-30-cm-standard-tasking",
+            "maxar-vantor-skywatch-vantor-15-cm-tasking"
+          ]
+        },
+        {
+          "provider_slug": "chang-guang-satellite",
+          "provider": "Chang Guang Satellite",
+          "value": 34,
+          "offers": [
+            "chang-guang-satellite-apollo-mapping-jilin-1-30-cm-standard-tasking"
+          ]
+        },
+        {
+          "provider_slug": "iceye",
+          "provider": "ICEYE",
+          "value": 63.38,
+          "offers": [
+            "iceye-skywatch-iceye-spot-fine-50-cm-sar-tasking-via-skywatch"
+          ]
+        },
+        {
+          "provider_slug": "satvu",
+          "provider": "SatVu",
+          "value": 78.54,
+          "offers": [
+            "satvu-up42-hotsat-mwir-thermal-3-5-m-tasking"
+          ]
+        },
+        {
+          "provider_slug": "capella-space",
+          "provider": "Capella Space",
+          "value": 166,
+          "offers": [
+            "capella-space-skywatch-capella-spotlight-50-cm-sar-tasking-via-skywatch"
+          ]
+        },
+        {
+          "provider_slug": "airbus-defence-and-space",
+          "provider": "Airbus Defence and Space",
+          "value": 414,
+          "offers": [
+            "airbus-defence-and-space-apollo-mapping-terrasar-x-staring-spotlight-up-to-25-cm-sar-tasking"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-GROUND",
+      "name": "Ground station time",
+      "unit": "USD/min",
+      "what": "Antenna time to talk to a satellite, per minute of contact.",
+      "value": 3.26,
+      "low": 2.25,
+      "high": 18.5,
+      "providers": 3,
+      "offers": 6,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "iops-space",
+          "provider": "IOPS Space",
+          "value": 2.25,
+          "offers": [
+            "iops-space-gsaas-pass-plan"
+          ]
+        },
+        {
+          "provider_slug": "sfera",
+          "provider": "Sfera",
+          "value": 3.26,
+          "offers": [
+            "sfera-sfera-standard-gsaas-plan"
+          ]
+        },
+        {
+          "provider_slug": "amazon-web-services",
+          "provider": "Amazon Web Services",
+          "value": 18.5,
+          "offers": [
+            "amazon-web-services-aws-ground-station-narrowband-on-demand-standard-sites",
+            "amazon-web-services-aws-ground-station-wideband-on-demand-standard-sites",
+            "amazon-web-services-aws-ground-station-narrowband-on-demand-premium-sites",
+            "amazon-web-services-aws-ground-station-wideband-on-demand-premium-sites"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-SUBORBITAL-SEAT",
+      "name": "Suborbital seat",
+      "unit": "USD/seat",
+      "what": "One seat on a rocket flight past the edge of space and back.",
+      "value": 299654,
+      "low": 224741,
+      "high": 449481,
+      "providers": 3,
+      "offers": 3,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "deep-blue-aerospace",
+          "provider": "Deep Blue Aerospace",
+          "value": 224741,
+          "offers": [
+            "deep-blue-aerospace-crewed-suborbital-spacecraft-on-nebula-1-6-seats-100-km"
+          ]
+        },
+        {
+          "provider_slug": "cas-space",
+          "provider": "CAS Space",
+          "value": 299654,
+          "offers": [
+            "cas-space-suborbital-tourism-vehicle-7-passengers"
+          ]
+        },
+        {
+          "provider_slug": "interstellor",
+          "provider": "InterstellOr",
+          "value": 449481,
+          "offers": [
+            "interstellor-cyz1-crewed-suborbital-capsule"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-BALLOON-SEAT",
+      "name": "Stratospheric balloon seat",
+      "unit": "USD/seat",
+      "what": "One seat in a pressurised capsule lifted to about 25–35 km. Not spaceflight.",
+      "value": 163200,
+      "low": 148889,
+      "high": 195840,
+      "providers": 3,
+      "offers": 3,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "iwaya-giken",
+          "provider": "Iwaya Giken",
+          "value": 148889,
+          "offers": [
+            "iwaya-giken-t-10-earther-pressurized-balloon-cabin-1-pilot-1-passenger-25-km"
+          ]
+        },
+        {
+          "provider_slug": "eos-x-space",
+          "provider": "EOS-X Space",
+          "value": 163200,
+          "offers": [
+            "eos-x-space-stratospheric-balloon-capsule-up-to-8-people-incl-pilot"
+          ]
+        },
+        {
+          "provider_slug": "zephalto",
+          "provider": "Zephalto",
+          "value": 195840,
+          "offers": [
+            "zephalto-celeste-capsule-stratospheric-balloon-25-km"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-ZEROG",
+      "name": "Parabolic flight",
+      "unit": "USD/person",
+      "what": "One person on an aircraft flying parabolas for short periods of weightlessness. Not spaceflight.",
+      "value": 8650,
+      "low": 5440,
+      "high": 11787,
+      "providers": 3,
+      "offers": 3,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "analog-astronaut-training-center-aatc",
+          "provider": "Analog Astronaut Training Center (AATC)",
+          "value": 5440,
+          "offers": [
+            "analog-astronaut-training-center-aatc-parabolic-flight-training"
+          ]
+        },
+        {
+          "provider_slug": "novespace-air-zero-g",
+          "provider": "Novespace / Air Zero G",
+          "value": 8650,
+          "offers": [
+            "novespace-air-zero-g-airbus-a310-zero-g-public-flight-aircraft-parabolic-not-space"
+          ]
+        },
+        {
+          "provider_slug": "astrax",
+          "provider": "ASTRAX",
+          "value": 11787,
+          "offers": [
+            "astrax-astrax-zero-gravity-day-trip-flight-from-nagoya-airport-small-jet-basic-course"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-LUNAR",
+      "name": "Lunar surface delivery",
+      "unit": "USD/kg",
+      "what": "Carrying a payload to the surface of the Moon, per kilogram.",
+      "value": null,
+      "low": null,
+      "high": null,
+      "providers": 1,
+      "offers": 1,
+      "published": false,
+      "constituents": [
+        {
+          "provider_slug": "astrobotic",
+          "provider": "Astrobotic",
+          "value": 1200000,
+          "offers": [
+            "astrobotic-griffin-lander-payload-delivery-to-lunar-surface"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-BROADBAND",
+      "name": "Satellite home internet",
+      "unit": "USD/month",
+      "what": "A standard home internet plan delivered by satellite, per month (roaming, business and priority plans excluded). A provider sold in many countries counts once, at the median of its country prices.",
+      "value": 74.99,
+      "low": 43.91,
+      "high": 117,
+      "providers": 5,
+      "offers": 368,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "eutelsat",
+          "provider": "Eutelsat",
+          "value": 43.91,
+          "offers": [
+            "eutelsat-nordnet-neosat-vital-france",
+            "eutelsat-nordnet-neosat-ultra-france",
+            "eutelsat-orange-orange-satellite-france",
+            "eutelsat-skydsl-skydsl2-zuhause-miniplus-germany",
+            "eutelsat-skydsl-skydsl2-zuhause-maxiplus-germany",
+            "eutelsat-vox-konnect-5-2-mbps-south-africa",
+            "eutelsat-vox-konnect-50-5-mbps-south-africa"
+          ]
+        },
+        {
+          "provider_slug": "starlink",
+          "provider": "Starlink",
+          "value": 52.49,
+          "offers": [
+            "starlink-residential-100-mbps-usa",
+            "starlink-residential-200-mbps-usa",
+            "starlink-residential-max-usa",
+            "starlink-residential-100-mbps-canada",
+            "starlink-residential-200-mbps-canada",
+            "starlink-residential-max-canada",
+            "starlink-residential-100-mbps-mexico",
+            "starlink-residential-max-mexico",
+            "starlink-residential-100-mbps-brazil",
+            "starlink-residential-max-brazil",
+            "starlink-residential-100-mbps-argentina",
+            "starlink-residential-max-argentina",
+            "starlink-residential-100-mbps-chile",
+            "starlink-residential-max-chile",
+            "starlink-residential-100-mbps-colombia",
+            "starlink-residential-max-colombia",
+            "starlink-residential-100-mbps-peru",
+            "starlink-residential-max-peru",
+            "starlink-residential-100-mbps-united-kingdom",
+            "starlink-residential-200-mbps-united-kingdom",
+            "starlink-residential-max-united-kingdom",
+            "starlink-residential-100-mbps-germany",
+            "starlink-residential-200-mbps-germany",
+            "starlink-residential-max-germany",
+            "starlink-residential-100-mbps-france",
+            "starlink-residential-200-mbps-france",
+            "starlink-residential-max-france",
+            "starlink-residential-100-mbps-italy",
+            "starlink-residential-200-mbps-italy",
+            "starlink-residential-max-italy",
+            "starlink-residential-100-mbps-spain",
+            "starlink-residential-200-mbps-spain",
+            "starlink-residential-max-spain",
+            "starlink-residential-100-mbps-poland",
+            "starlink-residential-200-mbps-poland",
+            "starlink-residential-max-poland",
+            "starlink-residential-lite-ukraine",
+            "starlink-residential-ukraine",
+            "starlink-residential-100-mbps-vietnam",
+            "starlink-residential-max-vietnam",
+            "starlink-residential-100-mbps-philippines",
+            "starlink-residential-max-philippines",
+            "starlink-residential-100-mbps-indonesia",
+            "starlink-residential-max-indonesia",
+            "starlink-residential-100-mbps-malaysia",
+            "starlink-residential-max-malaysia",
+            "starlink-residential-japan",
+            "starlink-residential-100-mbps-australia",
+            "starlink-residential-200-mbps-australia",
+            "starlink-residential-max-australia",
+            "starlink-residential-100-mbps-new-zealand",
+            "starlink-residential-200-mbps-new-zealand",
+            "starlink-residential-max-new-zealand",
+            "starlink-residential-nigeria",
+            "starlink-residential-lite-kenya",
+            "starlink-residential-kenya",
+            "starlink-residential-lite-ghana",
+            "starlink-residential-ghana",
+            "starlink-residential-lite-mongolia",
+            "starlink-residential-mongolia",
+            "starlink-residential-lite-bangladesh",
+            "starlink-residential-bangladesh",
+            "starlink-residential-lite-sri-lanka",
+            "starlink-residential-sri-lanka",
+            "starlink-residential-100-mbps-united-arab-emirates",
+            "starlink-residential-max-united-arab-emirates",
+            "starlink-residential-100-mbps-aland-islands",
+            "starlink-residential-200-mbps-aland-islands",
+            "starlink-residential-max-aland-islands",
+            "starlink-residential-100-mbps-albania",
+            "starlink-residential-200-mbps-albania",
+            "starlink-residential-max-albania",
+            "starlink-residential-100-mbps-antigua-and-barbuda",
+            "starlink-residential-max-antigua-and-barbuda",
+            "starlink-residential-100-mbps-armenia",
+            "starlink-residential-max-armenia",
+            "starlink-residential-200-mbps-ascension-island",
+            "starlink-residential-100-mbps-ascension-island",
+            "starlink-residential-ascension-island",
+            "starlink-residential-100-mbps-austria",
+            "starlink-residential-200-mbps-austria",
+            "starlink-residential-max-austria",
+            "starlink-residential-100-mbps-azerbaijan",
+            "starlink-residential-max-azerbaijan",
+            "starlink-residential-100-mbps-bahamas",
+            "starlink-residential-max-bahamas",
+            "starlink-residential-100-mbps-bahrain",
+            "starlink-residential-bahrain",
+            "starlink-residential-100-mbps-barbados",
+            "starlink-residential-max-barbados",
+            "starlink-residential-100-mbps-belgium",
+            "starlink-residential-200-mbps-belgium",
+            "starlink-residential-max-belgium",
+            "starlink-residential-benin",
+            "starlink-residential-lite-bhutan",
+            "starlink-residential-bhutan",
+            "starlink-residential-100-mbps-bolivia",
+            "starlink-residential-max-bolivia",
+            "starlink-residential-lite-botswana",
+            "starlink-residential-botswana",
+            "starlink-residential-100-mbps-bulgaria",
+            "starlink-residential-max-bulgaria",
+            "starlink-residential-lite-burundi",
+            "starlink-residential-burundi",
+            "starlink-residential-lite-cape-verde",
+            "starlink-residential-cape-verde",
+            "starlink-residential-max-caribbean-netherlands",
+            "starlink-residential-max-cayman-islands",
+            "starlink-residential-central-african-republic",
+            "starlink-residential-250-gb-chad",
+            "starlink-residential-chad",
+            "starlink-residential-100-mbps-christmas-island",
+            "starlink-residential-max-christmas-island",
+            "starlink-residential-100-mbps-cocos-keeling-islands",
+            "starlink-residential-max-cocos-keeling-islands",
+            "starlink-residential-lite-cook-islands",
+            "starlink-residential-cook-islands",
+            "starlink-residential-100-mbps-costa-rica",
+            "starlink-residential-max-costa-rica",
+            "starlink-residential-100-mbps-cote-d-ivoire",
+            "starlink-residential-cote-d-ivoire",
+            "starlink-residential-100-mbps-croatia",
+            "starlink-residential-200-mbps-croatia",
+            "starlink-residential-max-croatia",
+            "starlink-residential-100-mbps-curacao",
+            "starlink-residential-max-curacao",
+            "starlink-residential-100-mbps-cyprus",
+            "starlink-residential-max-cyprus",
+            "starlink-residential-100-mbps-czechia",
+            "starlink-residential-200-mbps-czechia",
+            "starlink-residential-max-czechia",
+            "starlink-residential-100-mbps-denmark",
+            "starlink-residential-200-mbps-denmark",
+            "starlink-residential-max-denmark",
+            "starlink-residential-100-mbps-dominica",
+            "starlink-residential-max-dominica",
+            "starlink-residential-100-mbps-dominican-republic",
+            "starlink-residential-max-dominican-republic",
+            "starlink-residential-250-gb-dr-congo",
+            "starlink-residential-dr-congo",
+            "starlink-residential-100-mbps-ecuador",
+            "starlink-residential-max-ecuador",
+            "starlink-residential-100-mbps-el-salvador",
+            "starlink-residential-max-el-salvador",
+            "starlink-residential-100-mbps-estonia",
+            "starlink-residential-200-mbps-estonia",
+            "starlink-residential-max-estonia",
+            "starlink-residential-250-gb-eswatini",
+            "starlink-residential-eswatini",
+            "starlink-residential-max-falkland-islands",
+            "starlink-residential-100-mbps-faroe-islands",
+            "starlink-residential-200-mbps-faroe-islands",
+            "starlink-residential-max-faroe-islands",
+            "starlink-residential-100-mbps-fiji",
+            "starlink-residential-max-fiji",
+            "starlink-residential-100-mbps-finland",
+            "starlink-residential-200-mbps-finland",
+            "starlink-residential-max-finland",
+            "starlink-residential-100-mbps-french-guiana",
+            "starlink-residential-max-french-guiana",
+            "starlink-residential-max-georgia",
+            "starlink-residential-200-mbps-gibraltar",
+            "starlink-residential-gibraltar",
+            "starlink-residential-100-mbps-greece",
+            "starlink-residential-200-mbps-greece",
+            "starlink-residential-max-greece",
+            "starlink-residential-100-mbps-guadeloupe",
+            "starlink-residential-max-guadeloupe",
+            "starlink-residential-100-mbps-guatemala",
+            "starlink-residential-max-guatemala",
+            "starlink-residential-100-mbps-guernsey",
+            "starlink-residential-200-mbps-guernsey",
+            "starlink-residential-max-guernsey",
+            "starlink-residential-250-gb-guinea-bissau",
+            "starlink-residential-guinea-bissau",
+            "starlink-residential-lite-guyana",
+            "starlink-residential-guyana",
+            "starlink-residential-max-haiti",
+            "starlink-residential-100-mbps-honduras",
+            "starlink-residential-max-honduras",
+            "starlink-residential-100-mbps-hungary",
+            "starlink-residential-200-mbps-hungary",
+            "starlink-residential-max-hungary",
+            "starlink-residential-100-mbps-iceland",
+            "starlink-residential-200-mbps-iceland",
+            "starlink-residential-max-iceland",
+            "starlink-residential-max-iraq",
+            "starlink-residential-100-mbps-ireland",
+            "starlink-residential-200-mbps-ireland",
+            "starlink-residential-max-ireland",
+            "starlink-residential-100-mbps-isle-of-man",
+            "starlink-residential-200-mbps-isle-of-man",
+            "starlink-residential-max-isle-of-man",
+            "starlink-residential-100-mbps-israel",
+            "starlink-residential-israel",
+            "starlink-residential-100-mbps-jamaica",
+            "starlink-residential-max-jamaica",
+            "starlink-residential-100-mbps-jersey",
+            "starlink-residential-200-mbps-jersey",
+            "starlink-residential-max-jersey",
+            "starlink-residential-lite-jordan",
+            "starlink-residential-jordan",
+            "starlink-residential-100-mbps-kazakhstan",
+            "starlink-residential-max-kazakhstan",
+            "starlink-residential-100-mbps-kiribati",
+            "starlink-residential-max-kiribati",
+            "starlink-residential-100-mbps-kosovo",
+            "starlink-residential-200-mbps-kosovo",
+            "starlink-residential-max-kosovo",
+            "starlink-residential-200-mbps-kuwait",
+            "starlink-residential-kuwait",
+            "starlink-residential-max-kyrgyzstan",
+            "starlink-residential-100-mbps-latvia",
+            "starlink-residential-200-mbps-latvia",
+            "starlink-residential-max-latvia",
+            "starlink-residential-250-gb-lesotho",
+            "starlink-residential-lesotho",
+            "starlink-residential-lite-liberia",
+            "starlink-residential-liberia",
+            "starlink-residential-lite-liechtenstein",
+            "starlink-residential-liechtenstein",
+            "starlink-residential-100-mbps-lithuania",
+            "starlink-residential-200-mbps-lithuania",
+            "starlink-residential-max-lithuania",
+            "starlink-residential-100-mbps-luxembourg",
+            "starlink-residential-200-mbps-luxembourg",
+            "starlink-residential-max-luxembourg",
+            "starlink-residential-lite-madagascar",
+            "starlink-residential-madagascar",
+            "starlink-residential-malawi",
+            "starlink-residential-lite-maldives",
+            "starlink-residential-maldives",
+            "starlink-residential-100-mbps-malta",
+            "starlink-residential-200-mbps-malta",
+            "starlink-residential-max-malta",
+            "starlink-residential-100-mbps-marshall-islands",
+            "starlink-residential-max-marshall-islands",
+            "starlink-residential-100-mbps-martinique",
+            "starlink-residential-max-martinique",
+            "starlink-residential-lite-mayotte",
+            "starlink-residential-mayotte",
+            "starlink-residential-100-mbps-micronesia",
+            "starlink-residential-max-micronesia",
+            "starlink-residential-100-mbps-moldova",
+            "starlink-residential-max-moldova",
+            "starlink-residential-100-mbps-montserrat",
+            "starlink-residential-max-montserrat",
+            "starlink-residential-lite-mozambique",
+            "starlink-residential-mozambique",
+            "starlink-residential-lite-nauru",
+            "starlink-residential-nauru",
+            "starlink-residential-100-mbps-netherlands",
+            "starlink-residential-200-mbps-netherlands",
+            "starlink-residential-max-netherlands",
+            "starlink-residential-250-gb-niger",
+            "starlink-residential-niger",
+            "starlink-residential-100-mbps-niue",
+            "starlink-residential-200-mbps-niue",
+            "starlink-residential-max-niue",
+            "starlink-residential-100-mbps-norfolk-island",
+            "starlink-residential-max-norfolk-island",
+            "starlink-residential-100-mbps-north-macedonia",
+            "starlink-residential-200-mbps-north-macedonia",
+            "starlink-residential-max-north-macedonia",
+            "starlink-residential-100-mbps-northern-mariana-islands",
+            "starlink-residential-max-northern-mariana-islands",
+            "starlink-residential-100-mbps-norway",
+            "starlink-residential-200-mbps-norway",
+            "starlink-residential-max-norway",
+            "starlink-residential-oman",
+            "starlink-residential-100-mbps-panama",
+            "starlink-residential-max-panama",
+            "starlink-residential-100-mbps-papua-new-guinea",
+            "starlink-residential-papua-new-guinea",
+            "starlink-residential-100-mbps-paraguay",
+            "starlink-residential-max-paraguay",
+            "starlink-residential-100-mbps-portugal",
+            "starlink-residential-200-mbps-portugal",
+            "starlink-residential-max-portugal",
+            "starlink-residential-200-mbps-puerto-rico",
+            "starlink-residential-max-puerto-rico",
+            "starlink-residential-lite-qatar",
+            "starlink-residential-qatar",
+            "starlink-residential-lite-reunion",
+            "starlink-residential-reunion",
+            "starlink-residential-100-mbps-romania",
+            "starlink-residential-200-mbps-romania",
+            "starlink-residential-max-romania",
+            "starlink-residential-lite-rwanda",
+            "starlink-residential-rwanda",
+            "starlink-residential-100-mbps-saint-barthelemy",
+            "starlink-residential-max-saint-barthelemy",
+            "starlink-residential-100-mbps-saint-martin",
+            "starlink-residential-max-saint-martin",
+            "starlink-residential-100-mbps-saint-vincent-and-the-grenadines",
+            "starlink-residential-max-saint-vincent-and-the-grenadines",
+            "starlink-residential-100-mbps-samoa",
+            "starlink-residential-max-samoa",
+            "starlink-residential-lite-sao-tome-and-principe",
+            "starlink-residential-sao-tome-and-principe",
+            "starlink-residential-lite-senegal",
+            "starlink-residential-senegal",
+            "starlink-residential-100-mbps-seychelles",
+            "starlink-residential-seychelles",
+            "starlink-residential-lite-sierra-leone",
+            "starlink-residential-sierra-leone",
+            "starlink-residential-100-mbps-sint-maarten",
+            "starlink-residential-max-sint-maarten",
+            "starlink-residential-100-mbps-slovakia",
+            "starlink-residential-200-mbps-slovakia",
+            "starlink-residential-max-slovakia",
+            "starlink-residential-100-mbps-slovenia",
+            "starlink-residential-200-mbps-slovenia",
+            "starlink-residential-max-slovenia",
+            "starlink-residential-100-mbps-solomon-islands",
+            "starlink-residential-max-solomon-islands",
+            "starlink-residential-somalia",
+            "starlink-residential-100-mbps-south-korea",
+            "starlink-residential-max-south-korea",
+            "starlink-residential-lite-south-sudan",
+            "starlink-residential-south-sudan",
+            "starlink-residential-100-mbps-svalbard-and-jan-mayen",
+            "starlink-residential-max-svalbard-and-jan-mayen",
+            "starlink-residential-100-mbps-sweden",
+            "starlink-residential-200-mbps-sweden",
+            "starlink-residential-max-sweden",
+            "starlink-residential-100-mbps-switzerland",
+            "starlink-residential-200-mbps-switzerland",
+            "starlink-residential-max-switzerland",
+            "starlink-residential-tajikistan",
+            "starlink-residential-100-mbps-timor-leste",
+            "starlink-residential-timor-leste",
+            "starlink-residential-tonga",
+            "starlink-residential-lite-trinidad-and-tobago",
+            "starlink-residential-trinidad-and-tobago",
+            "starlink-residential-100-mbps-turks-and-caicos-islands",
+            "starlink-residential-max-turks-and-caicos-islands",
+            "starlink-residential-100-mbps-tuvalu",
+            "starlink-residential-max-tuvalu",
+            "starlink-residential-100-mbps-u-s-virgin-islands",
+            "starlink-residential-max-u-s-virgin-islands",
+            "starlink-residential-100-mbps-uganda",
+            "starlink-residential-uganda",
+            "starlink-residential-100-mbps-uruguay",
+            "starlink-residential-max-uruguay",
+            "starlink-residential-lite-vanuatu",
+            "starlink-residential-vanuatu",
+            "starlink-residential-venezuela",
+            "starlink-residential-lite-yemen",
+            "starlink-residential-yemen",
+            "starlink-residential-lite-zambia",
+            "starlink-residential-zambia",
+            "starlink-residential-lite-zimbabwe",
+            "starlink-residential-zimbabwe"
+          ]
+        },
+        {
+          "provider_slug": "hughesnet",
+          "provider": "HughesNet",
+          "value": 74.99,
+          "offers": [
+            "hughesnet-select-usa",
+            "hughesnet-elite-usa",
+            "hughesnet-plano-flex-50-brazil"
+          ]
+        },
+        {
+          "provider_slug": "viasat",
+          "provider": "Viasat",
+          "value": 99.99,
+          "offers": [
+            "viasat-essentials-usa",
+            "viasat-unleashed-usa",
+            "viasat-unleashed-max-usa"
+          ]
+        },
+        {
+          "provider_slug": "yahsat",
+          "provider": "Yahsat",
+          "value": 117,
+          "offers": [
+            "yahsat-vox-yahclick-voice-ready-streaming-plans-10-20-mbps-south-africa"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-D2D",
+      "name": "Satellite texting from an ordinary phone",
+      "unit": "USD/month",
+      "what": "A paid monthly plan or add-on that lets an ordinary mobile phone send messages through satellites. Service bundled free into a phone plan is listed but not counted.",
+      "value": 8.41,
+      "low": 6.79,
+      "high": 10.54,
+      "providers": 4,
+      "offers": 7,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "one-nz",
+          "provider": "One NZ",
+          "value": 6.79,
+          "offers": [
+            "one-nz-one-nz-satellite-txt-add-on-new-zealand",
+            "one-nz-one-nz-satellite-data-add-on-new-zealand"
+          ]
+        },
+        {
+          "provider_slug": "kddi",
+          "provider": "KDDI",
+          "value": 6.83,
+          "offers": [
+            "kddi-au-starlink-direct-dedicated-plan-other-carriers-incl-povo-japan",
+            "kddi-au-starlink-direct-dedicated-plan-uq-mobile-other-plans-japan"
+          ]
+        },
+        {
+          "provider_slug": "t-mobile",
+          "provider": "T-Mobile",
+          "value": 10,
+          "offers": [
+            "t-mobile-t-satellite-add-on-for-t-mobile-customers-usa",
+            "t-mobile-t-satellite-non-t-mobile-customers-usa"
+          ]
+        },
+        {
+          "provider_slug": "rogers",
+          "provider": "Rogers",
+          "value": 10.54,
+          "offers": [
+            "rogers-rogers-satellite-canada"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "TVB-SATMSG",
+      "name": "Satellite messenger and phone plan",
+      "unit": "USD/month",
+      "what": "The monthly service plan for a satellite messenger or satellite phone (entry plan of each product line counts like any other).",
+      "value": 31.22,
+      "low": 22.49,
+      "high": 90.5,
+      "providers": 6,
+      "offers": 18,
+      "published": true,
+      "constituents": [
+        {
+          "provider_slug": "garmin",
+          "provider": "Garmin",
+          "value": 22.49,
+          "offers": [
+            "garmin-inreach-enabled-usa",
+            "garmin-inreach-essential-usa",
+            "garmin-inreach-standard-usa",
+            "garmin-inreach-premium-usa"
+          ]
+        },
+        {
+          "provider_slug": "globalstar",
+          "provider": "Globalstar",
+          "value": 24.95,
+          "offers": [
+            "globalstar-spot-x-basic-usa",
+            "globalstar-spot-x-advanced-usa",
+            "globalstar-spot-x-unlimited-usa",
+            "globalstar-spot-global-phone-orbit-150-usa"
+          ]
+        },
+        {
+          "provider_slug": "zoleo",
+          "provider": "ZOLEO",
+          "value": 27.49,
+          "offers": [
+            "zoleo-zoleo-prepare-usa",
+            "zoleo-zoleo-protect-usa"
+          ]
+        },
+        {
+          "provider_slug": "thuraya",
+          "provider": "Thuraya",
+          "value": 34.95,
+          "offers": [
+            "thuraya-outfitter-satellite-thuraya-economy-usa"
+          ]
+        },
+        {
+          "provider_slug": "inmarsat",
+          "provider": "Inmarsat",
+          "value": 55.95,
+          "offers": [
+            "inmarsat-outfitter-satellite-gsps-world-10-isatphone-usa"
+          ]
+        },
+        {
+          "provider_slug": "iridium",
+          "provider": "Iridium",
+          "value": 90.5,
+          "offers": [
+            "iridium-outfitter-satellite-go-exec-5-usa",
+            "iridium-outfitter-satellite-go-exec-unlimited-usa",
+            "iridium-outfitter-satellite-go-exec-600-annual-usa",
+            "iridium-outfitter-satellite-iridium-emergency-plan-usa",
+            "iridium-outfitter-satellite-iridium-starter-25-plan-usa",
+            "iridium-outfitter-satellite-iridium-power-250-plan-usa"
+          ]
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "2026.12",
+      "as_of": "2026-12-11",
+      "values": {
+        "TVB-LAUNCH": 7390,
+        "TVB-RIDE": null,
+        "TVB-EO-ARCHIVE": 7.4,
+        "TVB-EO-TASKING": 15.25,
+        "TVB-GROUND": 3.26,
+        "TVB-SUBORBITAL-SEAT": 299654,
+        "TVB-BALLOON-SEAT": 163200,
+        "TVB-ZEROG": 8650,
+        "TVB-LUNAR": null,
+        "TVB-BROADBAND": 74.99,
+        "TVB-D2D": 8.41,
+        "TVB-SATMSG": 31.22
+      }
+    }
+  ]
+}

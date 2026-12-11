@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Space services prices"
+version: "2026.12"
+date-released: 2026-12-11
+authors:
+  - name: "Thonverse"
+    website: "https://thonverse.com"
+    email: "data@thonverse.com"
+doi: "10.5281/zenodo.25094742"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25094743"
+    description: "Edition 2026.12"
+url: "https://thonverse.com/data"
+repository-code: "https://github.com/thonverse/space-services-prices"
+license: CC-BY-4.0
+keywords:
+  - space economy
+  - launch prices
+  - satellite internet
+  - satellite imagery
+  - Starlink
